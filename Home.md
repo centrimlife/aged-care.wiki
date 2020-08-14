@@ -1,1 +1,2 @@
-Welcome to the aged-care wiki!
+# [Centrim Life](centrimlife.com.au) brings the Power of technology to Aged Care
+In order to restrict the deadly pandemic from reaching the facility, all consumer interactions must be secured by establishing proper communication channels to not let them miss their loved ones. Different levels of consumer engagement programs must be conducted by staying within the limits. Your facility will need to establish a new working system by tracking and analyzing every hourly activity of a day, with the help of Centrim Life.
