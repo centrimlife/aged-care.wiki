@@ -1,0 +1,3 @@
+# Centrim Life for Aged Care
+
+Centrim Life technology enables your facility to reach out to every consumer individually by understanding their likes, dislikes, tastes, and requirements in daily life and transform your facility to the perfect home away from home for your consumers. The all-embracing categories of features make Centrim Life the best possible solution for your facility. It can assist your facility with almost everything in day to day activities. Control all of your community information and content in one place. 
